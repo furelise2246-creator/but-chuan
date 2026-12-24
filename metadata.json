@@ -1,0 +1,6 @@
+{
+  "name": "Bút Chuẩn — Kiểm Tra & Hiệu Đính Văn Bản",
+  "description": "Ứng dụng kiểm tra lỗi chính tả, ngữ pháp, dùng từ, dấu câu và văn phong tiếng Việt bằng Gemini API, hỗ trợ đọc và xuất Word, Excel, PowerPoint, PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
